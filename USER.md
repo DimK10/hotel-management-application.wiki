@@ -1,4 +1,5 @@
-# USER can:
+# USER
+USER can:
 1. sign in/ log in
 2. search based on:
 > * Hotel stars
