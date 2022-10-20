@@ -8,3 +8,4 @@ ADMIN can:
 6. Create reservations
 7. Cansel reservations
 8. Has a total view of the hotels and rooms that he one's   
+9. Create / Change room characteristics 
